@@ -1,0 +1,15 @@
+customer_id,snapshot_date,city_tier,age_group,acquisition_channel,loyalty_tier,preferred_category,marketing_consent,recency_days,frequency_180d,monetary_180d,return_rate_180d,avg_discount_pct_180d,avg_rating_180d,category_diversity_180d,ticket_count_90d,negative_ticket_rate_90d,avg_resolution_hours_90d,days_since_signup,sessions_30d,product_views_30d,cart_adds_30d,wishlist_adds_30d,abandoned_carts_30d,email_opens_30d,campaign_clicks_30d,last_visit_days_ago,churn_next_60d,split,churn_proba,predicted_class,actual
+CUST00184,2025-09-30,Tier 1,18-24,Instagram,Platinum,Wellness,No,14,3,2456.91,0.0,0.287,3.33,2,0,0.0,0.0,564,6,18,1,1,0,0,0,6,1,test,0.04741607615751944,0,1
+CUST01990,2025-09-30,Tier 2,18-24,Influencer,Silver,Skin Care,Yes,59,4,3877.77,0.0,0.225,4.5,3,0,0.0,0.0,231,11,29,3,3,2,4,1,7,1,test,0.0785019195289518,0,1
+CUST01655,2025-09-30,Tier 2,25-34,Google Search,NotEnrolled,Baby Care,No,13,2,1358.99,0.0,0.15,4.5,2,0,0.0,0.0,552,2,8,1,0,1,0,0,7,1,test,0.09035959200916768,0,1
+CUST02072,2025-09-30,Tier 1,18-24,Google Search,NotEnrolled,Hair Care,Yes,35,7,4340.19,0.0,0.42,3.43,4,0,0.0,0.0,526,4,15,1,1,1,0,0,1,1,test,0.11215229718495207,0,1
+CUST01303,2025-09-30,Tier 1,25-34,Google Search,NotEnrolled,Skin Care,Yes,20,1,844.74,0.0,0.18,4.0,1,1,0.0,10.9,262,3,11,1,1,0,3,0,0,1,test,0.12234392979913948,0,1
+CUST00838,2025-09-30,Tier 3,18-24,Google Search,NotEnrolled,Skin Care,Yes,9,1,402.67,0.0,0.51,5.0,1,1,1.0,14.8,335,11,65,4,1,1,7,1,12,1,test,0.12390899763255718,0,1
+CUST00592,2025-09-30,Tier 2,18-24,Referral,NotEnrolled,Makeup,Yes,20,1,627.36,0.0,0.4,4.0,1,0,0.0,0.0,197,3,8,2,1,1,0,0,1,1,test,0.12552045829660866,0,1
+CUST02298,2025-09-30,Tier 1,25-34,Organic,Gold,Baby Care,Yes,100,3,2204.46,0.0,0.413,3.33,3,0,0.0,0.0,418,13,60,7,2,3,0,0,36,1,test,0.18992920038727396,0,1
+CUST00866,2025-09-30,Tier 3,25-34,Referral,NotEnrolled,Makeup,No,26,1,1280.71,0.0,0.06,5.0,1,0,0.0,0.0,159,5,21,1,1,1,0,0,1,1,test,0.19609226443260203,0,1
+CUST01253,2025-09-30,Tier 2,45+,Referral,NotEnrolled,Makeup,Yes,99,2,2035.62,0.0,0.15,4.0,2,0,0.0,0.0,298,13,62,4,3,2,7,1,27,1,test,0.20302333695906932,0,1
+CUST02060,2025-09-30,Tier 1,45+,Google Search,NotEnrolled,Makeup,Yes,23,2,1331.01,0.5,0.235,3.5,2,2,0.5,22.2,79,4,13,2,1,1,3,0,6,1,test,0.2300608078372494,0,1
+CUST01617,2025-09-30,Tier 1,35-44,Influencer,Silver,Wellness,No,71,2,1632.85,0.0,0.23,4.0,2,1,1.0,20.4,554,9,30,4,1,3,0,0,6,1,test,0.2395267784473814,0,1
+CUST01826,2025-09-30,Tier 1,18-24,Referral,Silver,Skin Care,Yes,57,3,1929.3,0.0,0.29,3.67,3,0,0.0,0.0,419,0,0,0,0,0,0,0,15,1,test,0.24268451453093678,0,1
+CUST00938,2025-09-30,Tier 1,35-44,Google Search,NotEnrolled,Skin Care,Yes,26,1,1882.4,0.0,0.4,5.0,1,1,1.0,34.4,243,2,8,1,0,0,0,0,0,1,test,0.26177046167606427,0,1

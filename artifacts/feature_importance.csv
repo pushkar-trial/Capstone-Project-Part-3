@@ -1,0 +1,45 @@
+feature,importance
+recency_days,0.7360807532920642
+monetary_180d,0.09415445030169695
+return_rate_180d,0.03566863237407171
+last_visit_days_ago,0.021607957941283694
+product_views_30d,0.02034534946507233
+negative_ticket_rate_90d,0.013308927431836285
+days_since_signup,0.011470085930050904
+frequency_180d,0.011173822029581573
+abandoned_carts_30d,0.00782774959293404
+avg_rating_180d,0.007662256810764958
+avg_resolution_hours_90d,0.007294809234153805
+sessions_30d,0.005644286033474844
+avg_discount_pct_180d,0.00488050305417601
+campaign_clicks_30d,0.004878787415675392
+acquisition_channel_Organic,0.00486203213202211
+category_diversity_180d,0.0040549154058656415
+wishlist_adds_30d,0.001969590452244252
+cart_adds_30d,0.0017250739505857125
+preferred_category_Fragrance,0.001547492985435266
+preferred_category_Baby Care,0.0014426530186329271
+email_opens_30d,0.00103263136706054
+age_group_25-34,0.000408930295793128
+preferred_category_Skin Care,0.00038390392874761755
+loyalty_tier_Platinum,0.0003211240491871319
+marketing_consent_Yes,0.00021515713903960448
+city_tier_Tier 2,1.7264542125941797e-05
+city_tier_Tier 1,1.3286443942732554e-05
+preferred_category_Hair Care,7.573382480721857e-06
+acquisition_channel_Marketplace,0.0
+acquisition_channel_Instagram,0.0
+acquisition_channel_Influencer,0.0
+acquisition_channel_Google Search,0.0
+age_group_35-44,0.0
+age_group_45+,0.0
+city_tier_Tier 3,0.0
+age_group_18-24,0.0
+preferred_category_Wellness,0.0
+preferred_category_Makeup,0.0
+marketing_consent_No,0.0
+loyalty_tier_Silver,0.0
+loyalty_tier_NotEnrolled,0.0
+loyalty_tier_Gold,0.0
+acquisition_channel_Referral,0.0
+ticket_count_90d,0.0
